@@ -1,21 +1,35 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cleanLines } from '../web/model.mjs';
-test('trims, removes blanks and preserves first-seen order', () => {
-  assert.deepEqual(cleanLines('  Halifax\nLangley\nHalifax\n\nVancouver  '), {
-    text: 'Halifax\nLangley\nVancouver', count: 3, removed: 1,
+import { readFileSync } from 'node:fs';
+const data = JSON.parse(
+  readFileSync(new URL('../web/records.json', import.meta.url), 'utf8'),
+);
+
+import { find, normalize, category } from '../web/model.mjs';
+const all = normalize(data);
+test('project and response counts reconcile', () => {
+  for (const [i, p] of data.reports.entries())
+    assert.equal(find(all, '', i).length, p.count);
+  const usb = find(
+    all,
+    '',
+    data.reports.findIndex((x) => x.name === 'USB Chargers'),
+  );
+  assert.equal(usb.length, 50);
+  assert.equal(usb.filter((x) => x.code === 'r').length, 17);
+  assert.equal(usb.filter((x) => x.code === 'n').length, 32);
+  const r = find(usb, 'us-2018', '')[0];
+  assert.equal(r.code, 'a');
+  assert.match(r.links[0], /^https:\/\/recalls-rappels.canada.ca/);
+  assert.equal(category('Stop sale'), 'o');
+});
+test('an additional product remains searchable across projects', () => {
+  const x = normalize({
+    ...data,
+    rows: [
+      ...data.rows,
+      [0, 1000, 'Ëxample', 'ZX-9000', '', '', '', 'None', []],
+    ],
   });
+  assert.equal(find(x, 'example zx9000', '').length, 1);
 });
-test('supports Windows and old Mac line endings', () => {
-  assert.equal(cleanLines('a\r\nb\ra').text, 'a\nb');
-});
-test('empty text and whitespace produce an empty result', () => {
-  assert.deepEqual(cleanLines(' \n\t'), { text: '', count: 0, removed: 0 });
-});
-test('preserves case and Unicode', () => {
-  assert.equal(cleanLines('Québec\nquébec\n東京\nQuébec').text, 'Québec\nquébec\n東京');
-});
-test('treats markup as ordinary text', () => {
-  assert.equal(cleanLines('<script>alert(1)</script>\n<script>alert(1)</script>').text, '<script>alert(1)</script>');
-});
-test('rejects non-text input', () => { assert.throws(() => cleanLines(null), TypeError); });

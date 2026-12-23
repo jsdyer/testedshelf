@@ -1,0 +1,333 @@
+{
+  "edition": "2026-12-22",
+  "sources": [
+    {
+      "file": "h41.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2025-2026-cribs-cradles-bassinets-regulations.html",
+      "sha256": "ff2ff5842a7ef8df21786899088a72eeb4d630709e15c949a05d4e5821940632",
+      "period": "2025-2026",
+      "name": "Cribs, Cradles and Bassinets Regulations",
+      "count": 18
+    },
+    {
+      "file": "h42.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2025-2026-hazardous-substances-consumer-products-x-ray-fluorescence-analysis-wet-chemistry.html",
+      "sha256": "e4386f99534e615b3986ef81c7257f67ace019c8351baa5fc0c586eba6c8eff8",
+      "period": "2025-2026",
+      "name": "Hazardous substances in consumer products using X-Ray Fluorescence Analysis (XRF) and wet chemistry",
+      "count": 10
+    },
+    {
+      "file": "h43.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2025-2026-pacifiers-regulations.html",
+      "sha256": "e434697ec0cef318303c1652cfa4e9a2adf606afbae513020622c008b2fb3807",
+      "period": "2025-2026",
+      "name": "Pacifiers Regulations",
+      "count": 18
+    },
+    {
+      "file": "h44.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-children-jewellery-regulations.html",
+      "sha256": "b920d461787ee6a3b995ec648e3f0b6c98aa24e4cc14aeffa455daa3f7b0a002",
+      "period": "2024-2025",
+      "name": "Children's Jewellery Regulations",
+      "count": 38
+    },
+    {
+      "file": "h45.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-cosmetic-regulations-heavy-metals.html",
+      "sha256": "49bfd3c5025548d2b54ed544756edfaa4be9dff033907a8d44261ee1e5eaa9c9",
+      "period": "2024-2025",
+      "name": "Cosmetic Regulations (heavy metals)",
+      "count": 30
+    },
+    {
+      "file": "h47.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-compliance-verification-hazardous-substances-consumer-products-using-x-ray-fluorescence-analyzer-xrf-wet-chemistry.html",
+      "sha256": "2da1b9e4beb5bab19fa8eb03559c72c37f1b62f5e5c79010e8b27963846ae290",
+      "period": "2024-2025",
+      "name": "Compliance verification of hazardous substances in consumer products using X-Ray Fluorescence Analyzer (XRF) and wet chemistry",
+      "count": 13
+    },
+    {
+      "file": "h48.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-consumer-chemicals-containers.html",
+      "sha256": "06323e3e1ee16b2ed0d4979c5b566f7283f91ef9fd7d6e8ad5dfb7257d6bfaef",
+      "period": "2024-2025",
+      "name": "Consumer Chemicals and Containers Regulations, 2001",
+      "count": 55
+    },
+    {
+      "file": "h49.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-cosmetic-regulations.html",
+      "sha256": "c094656600a11f933b4c0ba61aaef6102dccc66cf5b68ed612c37cfc5129745f",
+      "period": "2024-2025",
+      "name": "Cosmetic Regulations",
+      "count": 96
+    },
+    {
+      "file": "h50.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-kettles-regulations.html",
+      "sha256": "309162cac07131efe4d138f9f4ed1f393419f6d7cdf93fc0b37e0eef46b8269c",
+      "period": "2024-2025",
+      "name": "Kettles regulations",
+      "count": 27
+    },
+    {
+      "file": "h51.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-high-chairs.html",
+      "sha256": "fc8f2df17519ee043538962202ddc0b7c5b3990ba52d2b78b6486e88258d38e2",
+      "period": "2024-2025",
+      "name": "High Chairs",
+      "count": 27
+    },
+    {
+      "file": "h52.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-toys-regulations-heavy-metals.html",
+      "sha256": "f37dcd2b1dff4678b59bb972c2eced1eccb3983bb8430bdd650aeee855cc1303",
+      "period": "2024-2025",
+      "name": "Toys regulations (heavy metals)",
+      "count": 35
+    },
+    {
+      "file": "h53.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2024-2025-toys-regulations-plush.html",
+      "sha256": "837468b81661fe802dd3bac9597baaf2d8ba3af6fe188c534d983a27b73fc472",
+      "period": "2024-2025",
+      "name": "Toys regulations (plush toys)",
+      "count": 25
+    },
+    {
+      "file": "h54.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-children-sleepwear-regulations.html",
+      "sha256": "debc3493eca2e4d78bb4b4c77b221f53e9861cf00f430e049a079defac0c4a3f",
+      "period": "2023-2024",
+      "name": "Children’s sleepwear regulations",
+      "count": 20
+    },
+    {
+      "file": "h55.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-cribs-cradles-bassinets-regulations.html",
+      "sha256": "05fbd4d4fe7d76f4fbb06ea24957baf675914f78debafcf422f8828dd6210b7f",
+      "period": "2023-2024",
+      "name": "Cribs, cradles and bassinets regulations",
+      "count": 16
+    },
+    {
+      "file": "h56.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-consumer-chemicals-containers.html",
+      "sha256": "48bcbe979b319c2fded2f3058e94be9dde828ddd06981fa06e4107d8e0e6db97",
+      "period": "2023-2024",
+      "name": "Consumer Chemicals and Containers Regulations, 2001",
+      "count": 49
+    },
+    {
+      "file": "h57.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-consumer-products-containing-lead-phthalates.html",
+      "sha256": "a8148e2e4d6726974ff417b6f1960a8c725d1bc8bef11e0c72f2dd64d94746dc",
+      "period": "2023-2024",
+      "name": "Consumer products containing lead and Phthalates",
+      "count": 38
+    },
+    {
+      "file": "h58.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-corded-window-coverings.html",
+      "sha256": "1efdfc44f57b28543f6509a023984b40090c95372d3c4573acf0ba0b1ec4a2ab",
+      "period": "2023-2024",
+      "name": "Corded Window Coverings Regulations",
+      "count": 44
+    },
+    {
+      "file": "h59.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-glazed-ceramics-glassware.html",
+      "sha256": "2231b99a4267cc04a34716e5a0910e0084a21cdea3d8b5d134b93b31dfee56ca",
+      "period": "2023-2024",
+      "name": "Glazed Ceramics & Glassware Regulations",
+      "count": 41
+    },
+    {
+      "file": "h60.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-surface-coating-materials.html",
+      "sha256": "42eab629672c4910ad5aefb7227c24fb16dd769201bc4bbfd58b9587013e87dd",
+      "period": "2023-2024",
+      "name": "Surface Coating Materials Regulations",
+      "count": 25
+    },
+    {
+      "file": "h61.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-toys-regulations-boric-acid.html",
+      "sha256": "58d21e0209dc9d8f6fc8f9c5b964ea9e4b15a2d515fa7974759f7f1b48cd43ef",
+      "period": "2023-2024",
+      "name": "Toys Regulations (Boric Acid)",
+      "count": 24
+    },
+    {
+      "file": "h62.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-toys-magnets-regulations.html",
+      "sha256": "128e232106117b791a47caaa83519ca5dc353a36a0764e76f08c7f52d09e0864",
+      "period": "2023-2024",
+      "name": "Toys (Magnets) Regulations",
+      "count": 23
+    },
+    {
+      "file": "h63.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-usb-chargers.html",
+      "sha256": "7a821c4c3e3c953fd60c77857f30809f15036d142ab83132cd417a1f9eee502e",
+      "period": "2023-2024",
+      "name": "USB Chargers",
+      "count": 50
+    },
+    {
+      "file": "h64.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-cosmetic-regulations-cyanoacrylate-ingredients.html",
+      "sha256": "8a4cbdf004b81b91f69f1180796a6c639fa4ebb573fabb30b1b80912387715d5",
+      "period": "2023-2024",
+      "name": "Cosmetic Regulations",
+      "count": 41
+    },
+    {
+      "file": "h65.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-drawstrings-childrens-upper-outerwear.html",
+      "sha256": "a636d6d860bb61a0a1f12e134a99f2cd46d6303d1ffaa07e9255f3e42c6427ff",
+      "period": "2023-2024",
+      "name": "Drawstrings on Children’s Upper Outerwear",
+      "count": 34
+    },
+    {
+      "file": "h66.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-mattresses-regulations.html",
+      "sha256": "b28c16613eddb27893e5adc8e267809c55ae06cc85390002eacf0c7f0d3a2151",
+      "period": "2023-2024",
+      "name": "Mattresses Regulations",
+      "count": 14
+    },
+    {
+      "file": "h68.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-childrens-polyurethane-foam-products.html",
+      "sha256": "a39140a4c59694c1b39955bc99987a464c7a6c5d470264abe2123a41b13dccc1",
+      "period": "2023-2024",
+      "name": "Children’s Polyurethane Foam Products",
+      "count": 19
+    },
+    {
+      "file": "h69.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-cosmetic-regulations.html",
+      "sha256": "634e8edd8cf2ab03d7d7c2fe04314e3b9df973e032a4751ceaa4b32fdfd45d41",
+      "period": "2023-2024",
+      "name": "Cosmetic Regulations (cosmetics in pressurized containers)",
+      "count": 50
+    },
+    {
+      "file": "h70.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-lighters-regulations.html",
+      "sha256": "928449d5f3c6c5e569b5024a2831c670f09bfe7a135fd3d8d736f8365f13272e",
+      "period": "2023-2024",
+      "name": "Lighters Regulations",
+      "count": 10
+    },
+    {
+      "file": "h71.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-children-jewellery.html",
+      "sha256": "8c86115ead8fb05a425a61ccecfe247b319c242db251c6dfa7278a09d3e4fdaa",
+      "period": "2022-2023",
+      "name": "Children’s jewellery",
+      "count": 36
+    },
+    {
+      "file": "h72.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2024-xray-fluorescence-analyzer-wet-chemistry.html",
+      "sha256": "c3f2682457f451eab4738b4cb88fb7b8a9bbd6f7a9952eb4070b0d9761857fba",
+      "period": "2022-2024",
+      "name": "Hazardous substances in consumer products using X-Ray Fluorescence Analyzer (XRF) and wet chemistry",
+      "count": 9
+    },
+    {
+      "file": "h73.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-cribs-cradles-bassinet-regulations.html",
+      "sha256": "24364f9701666a04d95acc6a88d8a1d9bfca0ae16c217107d8ae5c350faf1341",
+      "period": "2022-2023",
+      "name": "Cribs, Cradles and Bassinets Regulations",
+      "count": 16
+    },
+    {
+      "file": "h74.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-expansion-gates-expandable-enclosures-regulations.html",
+      "sha256": "e62d8a38616fc9bb1a8e1bd91f22d1611480510a1d5d127170c5ee5dcc8fcb57",
+      "period": "2022-2023",
+      "name": "Expansion Gates and Expandable Enclosures Regulations",
+      "count": 15
+    },
+    {
+      "file": "h75.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-consumer-chemicals-containers-regulations-2001.html",
+      "sha256": "237b2dbc0ca00b9a76baa3484230808a32857850a39921d0a1b9117db8a5a831",
+      "period": "2022-2023",
+      "name": "Consumer Chemicals and Containers Regulations, 2001",
+      "count": 32
+    },
+    {
+      "file": "h76.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-decorative-lighting-strings.html",
+      "sha256": "c2c36d599bc499bc2c9374225527812a73f5d2af774dbb1ab95858552ddb3745",
+      "period": "2022-2023",
+      "name": "Decorative Lighting Strings",
+      "count": 18
+    },
+    {
+      "file": "h78.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-textile-flammability-regulations-adult-clothing.html",
+      "sha256": "c102512b519586ded40284204ca75aad711aa110ace887939abaa07ec6a1343e",
+      "period": "2022-2023",
+      "name": "Textile Flammability Regulations (Adult Clothing)",
+      "count": 12
+    },
+    {
+      "file": "h79.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-pacifiers-regulations.html",
+      "sha256": "86f9100ca893a119a0a26cfa846e5140460f7202bcf810f0bae7456acffec0ad",
+      "period": "2022-2023",
+      "name": "Pacifiers Regulations",
+      "count": 17
+    },
+    {
+      "file": "h80.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-toys-regulations.html",
+      "sha256": "03a7b97d643215a8490942be8a6f46b03ad2fc9713b8787d9edee53020d26d68",
+      "period": "2022-2023",
+      "name": "Toys Regulations (Noise)",
+      "count": 10
+    },
+    {
+      "file": "h81.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-textile-floor-coverings-regulations.html",
+      "sha256": "a22cd89fd0e69971358d879a44d74b635ba23b531b59c5fe060f7036c1ac0261",
+      "period": "2022-2023",
+      "name": "Textile Floor Coverings Regulations",
+      "count": 14
+    },
+    {
+      "file": "h82.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-cosmetic-regulations.html",
+      "sha256": "d5c1ed3cfdef2fa2849bd87b340a0edba5dbb18b24a990fb6b8bb4a7f8cbd69e",
+      "period": "2022-2023",
+      "name": "Cosmetic Regulations",
+      "count": 30
+    },
+    {
+      "file": "h83.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2021-2022-corded-window-coverings-regulations.html",
+      "sha256": "e43f965cdcbea948653537d7d337383e1433761e38b7200b18729bdea723c386",
+      "period": "2022-2023",
+      "name": "Corded Window Coverings Regulations",
+      "count": 30
+    },
+    {
+      "file": "h84.raw",
+      "url": "https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2022-2023-liquid-filled-teethers.html",
+      "sha256": "3a5b9ef2c2cfe3dbe69a84d3a39ea49776a515b740e60d06e40bffe849e932b9",
+      "period": "2022-2023",
+      "name": "Liquid-filled Teethers",
+      "count": 13
+    }
+  ]
+}

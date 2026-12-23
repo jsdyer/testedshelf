@@ -1,40 +1,60 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA" data-theme="testedshelf">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="referrer" content="no-referrer">
+<title>Search Health Canada product inspection results · CoolCode</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./display.woff2" as="font" type="font/woff2" crossorigin>
+<script type="module" src="./app.mjs"></script>
+{{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<a class="skip" href="#main">Skip to tool</a>
+<header><nav class="wrap"><a href="https://coolcode.ca/"><svg xmlns="http://www.w3.org/2000/svg" class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect fill="#4a2a92" width="48" height="48" rx="11"/><circle fill="#f6d442" cx="21" cy="20" r="14"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="m32 30 9 10"/><path fill="none" stroke="#3e257c" stroke-width="4" d="m11 19 6 7 12-13"/></svg>CoolCode.ca</a><a href="#method" id="how">Sources &amp; method ↓</a></nav>
+
+<div class="wrap hero"><div class="kicker">Health Canada &nbsp; / &nbsp; Product inspections</div><h1>{{TITLE}}</h1>
+<p class="intro">Did inspectors check your model? Search selected product samples and see what happened after each inspection.</p>{{COMMITMENTS}}
+<svg viewBox="0 0 435 218" aria-hidden="true" class="art">
+<g stroke="#281953" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#b999f1" d="M19 180h393v15H19z"/>
+<g transform="rotate(-10 105 122)"><path d="M56 85h100v90H56z" fill="#ff7962"/><path fill="#f9f6ee" d="M56 85 77 64h95l-16 21z"/><path fill="#cb534d" d="M172 64v89l-16 22V85z"/><path fill="#ffda91" d="M86 85v30l15-8 12 8V85l16-21h-22z"/>
+<path fill="#fff" d="M66 135h62v28H66z"/><path stroke-width="4" d="M74 141v15m8-15v15m11-15v15m5-15v15m7-15v15m12-15v15"/></g>
+<g transform="rotate(14 310 130)"><path fill="#5ad8b8" d="M278 69h77l12 102h-95z"/><path fill="#fffae7" d="M278 69 292 54h49l14 15z"/><rect x="303" y="31" rx="3" width="28" height="23" fill="#9875db"/><path fill="#fff" d="M274 105h84l6 46h-91z"/><path d="M295 128q15-14 25 1t23-4" stroke="#883fc4" fill="none"/></g>
+<path stroke-width="24" d="m258 128 49 55"/><path stroke="#7043d3" stroke-width="14" d="m258 128 49 55"/>
+<circle cx="215" cy="87" r="75" fill="#ac90f1"/><circle cx="215" cy="87" r="63" fill="#d0f6f3"/>
+<path stroke="#fff" stroke-width="8" d="M167 83q3-26 30-38" fill="none"/>
+<g transform="rotate(-17 219 90)"><path fill="#aaaac4" d="M201 76V47h10v29zm27 0V47h10v29z"/>
+<rect x="188" y="71" width="63" height="56" rx="11" fill="#fff"/>
+<rect x="202" y="89" width="35" height="17" rx="3" fill="#402269"/><path stroke="#ffcf42" d="M210 97h19"/></g>
+<path stroke-width="3" fill="#fff" d="m60 5 5 18 18 5-18 5-5 18-5-18-18-5 18-5zm323 48 5 14 16 5-16 5-5 15-5-15-15-5 15-5z"/></g></svg></div></header>
+<main class="wrap" id="main">
+<div id="loading" class="bad" role="status">Loading the public records…<noscript> Enable JavaScript to explore the tables. The official sources are linked below.</noscript></div><div id="app" hidden>
+<section class="finder">
+<div class="controls"><label>Brand, model or sample source<input type="search" id="find" placeholder="e.g. Anker, USB, US2018"></label><label>Inspection project<select id="report"></select></label><button id="reset" class="btn primary">All samples</button></div>
+<div class="chips" id="quick"></div>
+</section>
+<section class="panel">
+<div class="row"><h2 id="title"></h2><a id="original" target="_blank" rel="noreferrer">Open project report ↗</a></div>
+<p id="subset"></p><div class="results">
+<div><div id="dots" aria-hidden="true"></div><p class="note" id="dotnote"></p></div>
+<div><p class="kicker">Filter by reported action</p><div id="actions"></div></div>
+</div>
+<p class="caution">Inspectors selected specific samples. These results cannot tell you the failure rate of a brand or prove your own item is safe.</p></section>
+<div class="row heading"><h2 id="total" role="status"></h2><button id="share" class="btn">Copy results link</button></div>
+<p class="note">Check the model, packaging and supplier. Quotation marks in the source can flag questions about a brand’s authenticity.</p>
+<div id="cards"></div><button class="btn primary" id="more">Show more samples ↓</button>
+</div>
+<!-- common-use-links -->
+<details id="method"><summary>Sources &amp; method</summary>
+<p><a href="https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report.html">Health Canada enforcement reports</a> · 41 selected projects from 2022–23 through 2025–26. We include tables with a brand, product name, sample source, country of origin, determination and corrective action. A row represents one listed sample. Some labels appear more than once.</p>
+<p>For instance, the <a href="https://www.canada.ca/en/health-canada/services/consumer-product-safety/reports-publications/industry-professionals/enforcement-summary-report/compliance-verification-project-2023-2024-usb-chargers.html">USB charger project</a> recorded 17 recalls and one alert among 50 products. For 32, there was no compliance issue detected. Other projects may record no action for other reasons. Always read the actual determination.</p>
+<p>We group actions for browsing. A recall, an alert, a commitment to correct and a stop-sale notice are different actions. The remaining group includes other responses. Some recalls went directly to customers without a public notice. Follow each official report for qualifications and footnotes. A product can be absent because it was outside these projects. Check the <a href="https://recalls-rappels.canada.ca/en">current Canadian recall search</a> for current guidance.</p><p>Source tables reproduced from Health Canada with shortened headings. This independent reference has no government endorsement. The names are the ones inspectors recorded, without independent authentication.</p></details>
+</main>
+<footer class="wrap"><div class="row"><span>By Jeffrey Dyer · <a href="https://coolcode.ca/">CoolCode.ca</a></span><span>Data checked <time id="date">2026-12-22</time> · Canadian dollars</span></div>
+<p>Searches and comparisons stay in your browser. The site counter receives the tool ID only. Source links open the publisher’s site.</p>
+<nav><a href="/recallradar/">Search Recall Radar</a> <a href="{{SOURCE_URL}}">Source code</a> {{ISSUE_LINK}}</nav></footer>
+</body></html>

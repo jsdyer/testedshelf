@@ -1,16 +1,26 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "testedshelf",
+  "title": "Tested Shelf",
+  "description": "Look up a sampled product by brand or model. See what Health Canada checked, what inspectors found and which actions followed.",
+  "category": "disclosures",
+  "tags": [
+    "chargers",
+    "Health Canada",
+    "product safety",
+    "toys",
+    "kettles",
+    "cribs",
+    "recalls",
+    "testing",
+    "inspections"
+  ],
+  "icon": "shield-alert",
+  "url": "/testedshelf/",
+  "source": "https://github.com/jsdyer/testedshelf",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "Selected Health Canada product enforcement tables span 2022–23 to 2025–26."
   }
 }
