@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="usb-chargers" viewBox="0 0 96 86">
+    <g transform="rotate(-12 48 42)">
+      <path fill="#b6acce" d="M34 27V5h8v22zm24 0V5h8v22z"/>
+      <path fill="#d5c6ed" d="M22 32q0-10 10-10h36q9 0 9 10v26L63 74 22 48z"/>
+      <path fill="#fff" d="M69 46 76 31q1-9-10-9H32q-10 0-14 17z"/>
+      <rect x="17" y="37" width="52" height="39" rx="9" fill="#fffaf0"/>
+      <rect x="28" y="49" width="30" height="14" rx="2" fill="#372261"/>
+      <path stroke="#ffc434" d="M35 56h16"/>
+    </g>
+    <path d="m81 11-8 9h7l-4 10 13-14h-7l5-8z" fill="#ffc434" stroke-width="2"/>
+  </symbol>
+  <symbol id="kettles-regulations" viewBox="0 0 96 86">
+    <path d="M64 27c38-13 34 41 2 35" fill="none" stroke-width="10"/>
+    <path d="M64 27c38-13 34 41 2 35" fill="none" stroke-width="4" stroke="#d6c8fb"/>
+    <path d="M30 30 5 24l15 35M44 10v13" fill="#c4b8e0"/>
+    <circle cx="44" cy="13" r="6" fill="#523189"/>
+    <path d="M21 29q20-20 43 0z" fill="#eae2ff"/>
+    <path d="M15 64q0-13 8-35h40q9 15 9 35l-4 7H19z" fill="#3bdcc1"/>
+    <path d="M30 38q-4 8-4 14" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M54 42h6m-6 8h6m-6 8h6"/>
+    <rect x="14" y="68" width="59" height="9" rx="4" fill="#705396"/>
+  </symbol>
+  <symbol id="high-chairs" viewBox="0 0 96 86">
+    <path d="M33 47 19 78m38-32 14 32M25 65h37" stroke-width="9"/>
+    <path d="M33 47 19 78m38-32 14 32M25 65h37" stroke-width="3" stroke="#ffcf6c"/>
+    <path d="m33 33-6-21Q26 6 21 6H11q-4 0-3 6l8 31q2 8 10 8h35v-8q1-9-8-9z" fill="#f6887b"/>
+    <path d="M61 38v13h-9V38" fill="#d5c8ff"/>
+    <rect x="19" y="28" width="66" height="11" rx="5" fill="#fff9e7"/>
+    <path fill="#43e3c8" d="M54 27 52 13h14l-2 14z"/>
+  </symbol>
+  <symbol id="plush" viewBox="0 0 96 86">
+    <g fill="#e79659">
+      <circle cx="26" cy="16" r="11"/><circle cx="70" cy="16" r="11"/>
+      <path d="M31 40C-1 57 20 71 30 58v14h36V58c15 16 29-5-2-18z"/>
+      <ellipse cx="48" cy="29" rx="28" ry="22"/>
+      <circle cx="27" cy="68" r="13"/><circle cx="69" cy="68" r="13"/>
+    </g>
+    <g stroke="none" fill="#ffe9b1">
+      <ellipse cx="48" cy="36" rx="13" ry="10"/>
+      <circle cx="27" cy="68" r="7"/><circle cx="69" cy="68" r="7"/>
+    </g>
+    <path stroke-width="6" d="M35 26v1m26-1v1m-15 5 2 2 2-2"/>
+    <path fill="#ff7562" d="m47 54 12-6v15l-11-5-11 5V48z"/>
+  </symbol>
+  <symbol id="2025-2026-pacifiers" viewBox="0 0 96 86">
+    <g transform="rotate(26 48 43)">
+      <path fill="#ffe694" d="M39 37q2-10-3-15C23 2 73 2 60 22q-5 5-3 15z"/>
+      <path fill="#7ff2cc" d="M48 35C-7 9 13 71 48 49 83 71 103 9 48 35Z"/>
+      <path stroke-width="6" d="M25 40h1m44 0h1"/>
+      <circle cx="48" cy="58" r="18" fill="none" stroke-width="14"/>
+      <circle cx="48" cy="58" r="18" fill="none" stroke-width="7" stroke="#b399f8"/>
+      <rect x="35" y="33" width="26" height="16" rx="8" fill="#ff8976"/>
+    </g>
+  </symbol>
+  <symbol id="2024-2025-children-jewellery" viewBox="0 0 96 86">
+    <path d="M18 17q28-19 60 0" stroke-width="6" fill="none"/>
+    <g fill="#b095ff">
+      <circle cx="18" cy="17" r="8"/><circle cx="78" cy="17" r="8"/>
+      <circle cx="13" cy="32" r="8" fill="#ffdf69"/><circle cx="83" cy="32" r="8" fill="#ffdf69"/>
+      <circle cx="20" cy="46" r="8" fill="#65e8cf"/><circle cx="76" cy="46" r="8" fill="#65e8cf"/>
+      <circle cx="34" cy="51" r="8"/><circle cx="62" cy="51" r="8"/>
+      <circle cx="48" cy="51" r="7" fill="#ffdf69"/>
+      <path fill="#ff856d" d="M48 59c-9-13-29 1 0 21 29-20 9-34 0-21z"/>
+    </g>
+  </symbol>
+  <symbol id="box" viewBox="0 0 96 86">
+    <path fill="#ffc467" d="m14 25 35-15 34 15v37L48 78 14 62z"/>
+    <path fill="none" d="m14 25 34 15 35-15M48 40v38"/>
+    <path fill="#fff2d8" d="m27 20 33 15v15l9-4V31L36 16z"/>
+  </symbol>
+</svg>

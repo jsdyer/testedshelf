@@ -10,9 +10,10 @@ import {
   route,
   start,
 } from './ui.mjs';
-import { labels, normalize, find } from './model.mjs';
-const presets = await fetch('./presets.json').then((r) => r.json());
-start((data) => {
+import { labels, normalize, find, rounds } from './model.mjs';
+import { shelf } from './shelf.mjs';
+start(async (data) => {
+  const presets = await fetch('./presets.json').then((r) => r.json());
   const all = normalize(data),
     p = params(),
     ids = presets.map(([, slug]) =>
@@ -20,15 +21,27 @@ start((data) => {
     );
   const report = $('report'),
     query = $('find');
-  let code = Object.hasOwn(labels, p.get('action')) ? p.get('action') : '',
+  let code = '',
     limit = 12;
   options(report, [
     ['', 'All projects'],
     ...data.reports.map((r, i) => [i, r.period + ' · ' + r.name]),
   ]);
-  report.value = p.has('project') ? p.get('project') : ids[0];
-  if (report.selectedIndex === -1) report.value = '';
-  query.value = p.get('q') || '';
+  function readSearch(input) {
+    code = Object.hasOwn(labels, input.get('action'))
+      ? input.get('action')
+      : '';
+    report.value = input.get('project') ?? '';
+    if (report.selectedIndex === -1) report.value = '';
+    query.value = input.get('q') || '';
+  }
+  report.value = '';
+  document.querySelector('.skip').onclick = (event) => {
+    event.preventDefault();
+    $('main').tabIndex = -1;
+    $('main').focus();
+    $('main').scrollIntoView();
+  };
   function choose(id) {
     report.value = id;
     query.value = '';
@@ -153,7 +166,9 @@ start((data) => {
           : 'Select an action to narrow the list.')
       : 'Try a model number or search all projects.';
     $('total').textContent =
-      count(filtered.length) + (filtered.length === 1 ? ' result' : ' results');
+      count(filtered.length) +
+      (filtered.length === 1 ? ' result' : ' results') +
+      (code ? ' · ' + labels[code][0] : '');
     $('cards').replaceChildren(...filtered.slice(0, limit).map(card));
     $('more').hidden = filtered.length <= limit;
     if (!filtered.length) {
@@ -176,5 +191,29 @@ start((data) => {
       $('cards').append(empty);
     }
   }
-  draw();
+  const open = shelf(
+    rounds(presets, data.reports, all),
+    card,
+    (id, filter, search) => {
+      if (search) readSearch(search);
+      if (id != null) {
+        report.value = id;
+        query.value = '';
+        code = filter;
+      }
+      draw();
+      if (id != null) {
+        const target = filter ? $('total') : $('title');
+        target.tabIndex = -1;
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ block: 'start' });
+      }
+    },
+  );
+  open(p);
+  window.addEventListener('hashchange', () => {
+    const incoming = params();
+    if (['q', 'shelf', 'project', 'action'].some((key) => incoming.has(key)))
+      open(incoming);
+  });
 });

@@ -1,7 +1,7 @@
 {
   "id": "testedshelf",
   "title": "Tested Shelf",
-  "description": "Look up a sampled product by brand or model. See what Health Canada checked, what inspectors found and which actions followed.",
+  "description": "Guess how many samples led to recalls, then explore Health Canada’s inspection results by brand, model or product.",
   "category": "disclosures",
   "tags": [
     "chargers",
@@ -12,7 +12,10 @@
     "cribs",
     "recalls",
     "testing",
-    "inspections"
+    "inspections",
+    "quiz",
+    "USB",
+    "plush toys"
   ],
   "icon": "shield-alert",
   "url": "/testedshelf/",

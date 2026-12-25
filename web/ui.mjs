@@ -34,13 +34,13 @@ export function route(obj) {
     location.pathname + '#' + new URLSearchParams(obj),
   );
 }
-export function share(button) {
+export function share(button, getUrl = () => location.href) {
   button.onclick = async () => {
     try {
-      await navigator.clipboard.writeText(location.href);
+      await navigator.clipboard.writeText(getUrl());
       button.textContent = 'Link copied';
     } catch {
-      window.prompt('Copy this link', location.href);
+      window.prompt('Copy this link', getUrl());
     }
     setTimeout(() => (button.textContent = button.dataset.text), 1800);
   };
@@ -54,7 +54,7 @@ export async function start(render) {
     if (!response.ok) throw new Error('Source data unavailable');
     const data = await response.json();
     const withMethod = location.hash === '#method';
-    render(data);
+    await render(data);
     $('date').textContent = data.edition;
     $('loading').hidden = true;
     $('app').hidden = false;
